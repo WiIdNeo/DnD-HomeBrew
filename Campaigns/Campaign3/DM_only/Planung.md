@@ -1,54 +1,138 @@
-# Die Lange Nacht – Ideensammlung
+# Map
 
-*Kurzkampagne, 2 Sessions à 5h, Mesoamerika-inspiriertes Setting entlang eines Höllengrabens*
+```mono
+        Siedlung der Eroberer
+        |                   |
+    Der Straße          Richtung Riss
+    durch den               |
+    Djungel folgen          |
+        |                   |
+        v                   v
+    Hinterhalt          Fördergrube
+    |       |               |
+    v       v               |
+helfen      laufen          |
+    |_______|_______________|
+                |
+                v
+            Dorf der
+            Eingeborenen
+                |
+                v
+----------Tempelgelände-------------
+    ____________|_____________
+    |                        |
+    v                        v
+Djungel                    Straße
+    |________________________|
+                |
+                v
+            Bosskampf
+        ________|________
+        |               |
+        v               v
+    Ending A:           Ending B:
+    Prinzessin wird     Prinzessin wird
+    gerettet,           geopfert
+    Selbstopfer
+```
 
-> Alle Namen sind Vorschläge und frei austauschbar. Die Eroberer sind nur grob umrissen (europäisch geprägt), Details folgen von dir.
+# Stationen
+
+## 0 Siedlung der Eroberer
+
+Die kampagne startet, wenn die Gruppe die Siedlung verlässt, nur Beschreibung für den Prolog
+
+## 1a
+
+Wenn die Gruppe den Straßen durch den Wald folgt, treffen sie nach einiger Zeit eine Patroullie der Eroberer.
+Diese giben einen ersten Hinweis auf die Pyramide.
+
+### 1a.a
+
+Wenn die Gruppe mit der Patroullie geht, geraten sie in einen Hinterhalt der Ureinwohner.
+
+### 1a.b
+
+Wenn die Gruppe nicht mit der Patroullie geht, dann bekommt sie nurnoch mit, wie sie angegriffen wird und haben die Wahl, ob sie helfen oder nicht.
+
+## 1b
+
+Die Fördergrube ist eigentlich nur ein kleines Gefangenlager am Rande des Abgrunds. Wo die Siedler gefangene Ureinwohner in Käfigen in den Abgrund hinablassen. Sie werden vom Dampf verschluckt, selten hört man ein Gebet oder einen Schrei heraufdringen.
+Wenn der Käfig kurz darauf wieder hochgezogen wird, ist der Gefangene weg, die Käfige sind immer mal demoliert oder Blutbesudelt und voll mit Gold und anderen Metallen.
+
+Die Gruppe kann dieses Phänomen betrachten und mit einem Gefangenen reden. Dieser gibt einen ersten  Hinweis auf die Pyramide.
+
+## 2
+
+Egal, welchen Weg die Gruppe wählt, kommt sie ins Dorf der Eingeborenen.
+
+Hier kann sie mit einem NPC, einem alten Priester sprechen. Dieser hat eine Dunkle Vorahnung, was die Entführer mit der Prinzessin vorhaben.
+Er weiß, dass es die Welt zerstören könnte, aber er hat empfindet auch Hass auf die Eroberer und weiß von den Gräultaten an der Fördergrube.
+
+Dieser NPC teasert beides an, hilft jedoch mit einer Wegbeschreibung zum Tempel. Selbst mikommen oder Begleiter beiseite stellen tut er nicht,
+Er akzeptiert es als Willen der Mächte, was passiert. Vielleicht sogar als Strafe für die Menschen.
+
+## 3
+
+Die Gruppe kommt dem Tempel näher, und kann den Tempel sehen.
+
+### 3.a
+
+Die Straße ist voll mit Kultisten, also ist dieser Weg Kampflastig.
+
+### 3.b
+
+Eine alternativ-route ist der Weg durch den Djungel. Er ist weniger Kampflastig, umfasst aber mehr Skillchecks und eventuell rätsel.
+
+## 4
+
+Beim Kultisten anzukommen hält er eine Rede.
+
+Der Endkampf soll etwas indirekt sein. Der Boss ist vermutlich zu stark, als dass die Gruppe ihn einfach besiegen könnte. Vermutlich Richtung Level 15 oder so, aber er kämpft garnicht direkt, sondern nutzt spezialaktionen und reaktionen, um das Ritual voranzubringen. Die Gruppe wird eher gegen die Adds und Diener kämpfen und Kampfmechaniken spielen, wie das Zerstören von Pylonen etc.
+
+## 5a
+
+Wenn die Gruppe es schafft die Prinzessin zu retten, nutzt der Kultist eine Reaktion, um der Prinzessin eine Blutige wunde zu schlagen und dann mit dem Blutigen Dolch in den Abgrund springt. Er opfert sich selbst, um das Ritual zu vervollständigen
+
+## 5b
+
+Wenn die Gruppe es nicht schafft, das Ritual zu stoppen, wird die Prinzessin einfach geopfert.
+
+## 6
+
+Epilog ist eine Geschichte, vielleicht von dem Dorfsältesten erzählt. Es geht um den Aufstieg des Dämonen und dass er die Welt verschlingen wird. Es soll ein Teaser auf eine Folge-Kampagne sein.
+
+
+# Die Welt
+
+Die Welt wird schon einige Elemente aus meiner eigenen Welt und dem angepassten universum enthalten. Hier sollte ich einen Erklärtext schreiben.
+
+# Mechanisch
+
+Durch die Skirmisching und MMO-Mechaniklastigkeit würde ich ohne OA bei weglaufen spielen. Nur, wenn es lore-weise passt würde ich das zulassen. Ansonsten ist der Kampf zu stationär. Aber, da es diese Überfall-mechanik nutzt, würde ich mit Flanking als Vorteil-Wurf spielen.
+
+# Schwierigkeit und Level
+
+Die Kampagne wird ohne XP gespielt, da sie nur eine Session umfasst.
+
+Die In-Game-Zeit umfasst nur 1,5d. Damit gibt es auf der Hälfte eine lange Rast, ansonsten nur kurze. Damit sind die Ressourcen an Spell-Slots sehr begrenzt. Also entweder eine Extra-Regel zum Recharge oder das Level so hoch, dass sie mit den Ressourcen mehrere Kämpfe beschtreiten können.
+
+Die Spielergruppe wird aus 2 spielern und einem NPC bestehen. Aufteilung wird vermutlich die Holy Trinity aus Tank, DD und Heiler.
+
+Für die Gegner würde ich in dieser Kampagne verschiedene Charactere erschaffen, welche ich als Blaupause nutze. Für normale Hordengegner vermutlich Level 2 und 3, für gute Kultisten 5 und für den Endboss eine Trinity aus dem Hauptkultisten (Level ~14) und zwei oder drei Untergeordnete Kultisten je level 7. Dann würden 3 Level 7 Charactere durch die bessere Aufteilung in DD, Heiler und Tank im Vorteil sein.
+
+# Zeitablauf
+
+Die Eroberer sind noch nicht ewig im Land und sie sind auch noch nicht allzu weit vorgedrungen. Durch den Graben und die Erze haben sie vorerst alles, was sie brauhcen und erobern nur langsam weiter, um mehr "Arbeiter" rekrutieren zu können.
+Die Straßen der Ureinwohner werden langsam vom Jungle zurückerobert, sind aber noch gut zusehen.
+
 
 ---
 
-## 1. Kernidee
+## Aussprache und Namen
 
-Mitten durch den Regenwald zieht sich ein gewaltiger **Grabenbruch**, ein stabiles Portal in den Abyss / die Höllen. Seit Jahrhunderten handeln die Einheimischen nach strengen Regeln mit den Dämonen darin: Opfer und Gefallen gegen Gold, Jade und Erze aus der Tiefe.
-
-Die **Eroberer** sind wegen genau dieses Handels gekommen. Zu Hause predigen sie gegen Dämonenpakte, hier haben sie den Handel an sich gerissen. Sie fördern maßlos und bezahlen mit versklavten Einheimischen.
-
-Eine radikale Sekte entführt die **Tochter des Gouverneurs**. Der Gouverneur hat den Förderpakt mit seinem Blut unterzeichnet. Wird seine Erbin am Abgrund geopfert, geht der Pakt auf die Sekte über. Die Dämonen würden sich gegen die Kolonie wenden, und die Sekte hätte eine Macht in der Hand, die niemand kontrollieren kann.
-
-**Struktur:** Die Gruppe folgt dem Graben von der Kolonie bis zum Tempel. Linear, mit eingebauter Deadline: die längste Nacht des Jahres.
-
----
-
-## 2. Levelempfehlung
-
-**Level 5, bei fehlendem Heiler eher Level 6.**
-
-Ab Level 5 gibt es Extra Attack und Zauber des 3. Grades (Fireball, Revivify, Counterspell, Spirit Guardians). Eine 3er-Gruppe hat genug Durchschlagskraft, und Revivify ist der Notfallknopf. Die Gegner dürfen gleichzeitig lore-technisch einiges können:
-
-| Gegner | Grundlage (Monster Manual) | CR |
-|---|---|---|
-| Sektenkrieger | Cultist / Guard, reskinned | 1/8 – 1/2 |
-| Koloniale Soldaten | Guard / Veteran | 1/8 – 3 |
-| Jaguarkrieger | Veteran oder Berserker mit Tarnung | 2 – 3 |
-| Sektenpriester | Cult Fanatic / Priest | 2 |
-| Jaguar | Panther-Werte, etwas stärker | 1/4 – 1 |
-| Riesenschlange | Giant Constrictor Snake | 2 |
-| Wer-Jaguar | Weretiger, reskinned | 4 |
-| Niedere Dämonen am Graben | Imp, Quasit, Dretch, Barbed Devil | 1/4 – 5 |
-| Grabenbestie (z. B. Höllenhund) | Hell Hound | 3 |
-| Sektenführer (Boss) | eigener Statblock, ca. CR 5–6 mit Lair Actions | 5–6 |
-| Yohuals Manifestation | eigener Statblock, skaliert mit Ritualfortschritt | 6–8 |
-
-**Tipps für die 3er-Gruppe:**
-- Ein NPC-Begleiter als Sidekick (Mazatl oder Citlali).
-- Heiltränke als Teil der Ausrüstung vom Gouverneur.
-- Wenige, aber interessante Kämpfe mit Terrain: Lianen, Wasser, Treppen, die Grabenkante.
-- Den Endboss über den Ritualfortschritt skalieren: Je schneller die Gruppe, desto schwächer die Manifestation.
-
----
-
-## 3. Aussprache und Namen
-
-### 3.1 Aussprache-Hilfe
+###  Aussprache-Hilfe
 
 Die Namen sind an Nahuatl (Azteken) und Yukatekisches Maya angelehnt, aber vereinfacht.
 
@@ -65,7 +149,7 @@ Die Namen sind an Nahuatl (Azteken) und Yukatekisches Maya angelehnt, aber verei
 
 **Betonung:** Nahuatl meist auf der vorletzten, Maya meist auf der letzten Silbe. Am Tisch ist das aber völlig egal, Hauptsache konsistent.
 
-### 3.2 Baukasten für eigene Namen
+###  Baukasten für eigene Namen
 
 | Nahuatl | Bedeutung | Maya | Bedeutung |
 |---|---|---|---|
@@ -88,7 +172,7 @@ Die Namen sind an Nahuatl (Azteken) und Yukatekisches Maya angelehnt, aber verei
 
 Beispiele: *Coatepec* (Schlangenberg), *Mixtlan* (Wolkenort), *Yax Balam* (Erster Jaguar), *Chak Ek'* (Großer Stern).
 
-### 3.3 Personennamen (Einheimische)
+### Personennamen (Einheimische)
 
 **Weiblich (Nahuatl):** Itzel (*IT-sel*), Xochi (*SCHO-tschi*), Citlali (*sit-LA-li*, Stern), Nayeli (*na-JE-li*), Yaretzi (*ja-RET-si*), Ameyal (*a-ME-jal*, Quelle), Izel (*I-sel*), Tecuani (*te-KWA-ni*), Atzin (*AT-sin*), Mixtli (*MISCH-tli*, Wolke), Coaxoch (*KO-a-schotsch*, Schlangenblume), Miyotl (*MI-jotl*)
 
@@ -98,7 +182,7 @@ Beispiele: *Coatepec* (Schlangenberg), *Mixtlan* (Wolkenort), *Yax Balam* (Erste
 
 **Männlich (Maya):** Balam (*ba-LAM*, Jaguar), K'inich (*KI-nitsch*), Chak Ek' (*tschak EK*), Kan Balam (*kan ba-LAM*), Yax Pak (*jasch PAK*), Ah Puch (*ach PUTSCH*), Tutul (*tu-TUL*)
 
-### 3.4 Titel
+### Titel
 
 | Titel | Aussprache | Bedeutung |
 |---|---|---|
@@ -111,7 +195,7 @@ Beispiele: *Coatepec* (Schlangenberg), *Mixtlan* (Wolkenort), *Yax Balam* (Erste
 | Tlacuilo | *tla-KWI-lo* | Schreiber/Maler von Bilderhandschriften |
 | Grabensprecher | – | Eigener Titel deiner Welt: Priester, die den Dämonenhandel verhandeln |
 
-### 3.5 Ortsnamen zur freien Verwendung
+### Ortsnamen zur freien Verwendung
 
 | Name | Aussprache | Bedeutung / Idee |
 |---|---|---|
@@ -125,24 +209,15 @@ Beispiele: *Coatepec* (Schlangenberg), *Mixtlan* (Wolkenort), *Yax Balam* (Erste
 | Ek' Balam | *ek ba-LAM* | „Sternenjaguar“, alte Wachstation am Graben |
 | Tzompan | *TSOM-pan* | Schaurige Felsterrasse über dem Abgrund |
 
-### 3.6 Optionale Namen für die Eroberer (iberisch angehaucht)
-
-Nur als Platzhalter, bis du ihre Kultur festgelegt hast.
-
-**Männlich:** Don Aurelio de Valcárcel, Rodrigo Saldaña, Fray Tomás Ibarra, Hernán Montalvo, Esteban Quiroga, Gaspar de Lerma
-**Weiblich:** Doña Isabela, Inés, Leonor, Catalina, Mencía, Beatriz
-**Orte:** Nueva Aurora, San Lumen del Abismo, Puerto Real, Fuerte Santa Brígida
-
----
 
 ## 4. Der Graben, der Pakt und der Dämon
 
 ### 4.1 Ixmictla – der Grabenbruch
 
-- **Aussehen:** Ein Riss im Kontinent, kilometerbreit und unermesslich tief. Die Wände sind von Lianen und Würgefeigen bewachsen, weiter unten nackter, schwarzer Fels, ganz unten ein rötliches Glühen.
+- **Aussehen:** Ein Riss im Kontinent, kilometerbreit und unermesslich tief. Die Wände sind von Lianen und Würgefeigen bewachsen, weiter unten nackter Fels, ganz unten ein rötliches Glühen.
 - **Klima am Rand:** Aus der Tiefe steigt heiße Luft auf. Über der Kante hängt fast immer Nebel und Dampf. Es riecht nach Schwefel, manchmal regnet feine Asche.
 - **Flora und Fauna:** Je näher am Rand, desto seltsamer. Pflanzen mit dunkelroten Blättern, Insekten mit Glutaugen, Tiere, die unnatürlich groß oder aggressiv sind. Die Asche macht den Boden aber auch extrem fruchtbar.
-- **Der Atoyac-Fluss** stürzt an einer Stelle als riesiger Wasserfall in den Graben und verdampft, bevor er unten ankommt. Gutes Panorama, guter Orientierungspunkt.
+- **Der Atoyac-Fluss** stürzt an einer Stelle als riesiger Wasserfall in den Graben. Gutes Panorama, guter Orientierungspunkt.
 - **Wachstationen:** Entlang des Grabens stehen alte Schreine und Terrassen der Einheimischen, an denen früher gehandelt wurde. Viele davon sind jetzt verlassen oder von den Eroberern übernommen.
 
 ### 4.2 Der Alte Tribut – wie die Einheimischen handelten
@@ -151,7 +226,7 @@ Nur als Platzhalter, bis du ihre Kultur festgelegt hast.
 - Bezahlt wurde mit festgelegten Opfern zu festen Kalendertagen: Blut aus eigener Hand (Selbstkasteiung war historisch weit verbreitet), Kakao, Jade, Copal, Tiere, gefangene Krieger, in seltenen Fällen Freiwillige.
 - Die Gegenleistung war **begrenzt**: Gold, Jade und Obsidian für Tempel und Schmuck, nicht mehr. Die Einheimischen wussten, dass jeder große Gefallen einen großen Preis hat.
 - Alle 52 Jahre (ein Kalenderzyklus) wurde der Pakt erneuert. Historisches Vorbild: die aztekische **Neue-Feuer-Zeremonie**.
-- **Absolutes Tabu:** Mit den großen Fürsten in der Tiefe verhandeln. Wer das versucht, gefährdet alle.
+- **Absolutes Tabu:** Mit den großen Fürsten der Tiefe verhandeln. Wer das versucht, gefährdet alle.
 
 ### 4.3 Der Pakt der Eroberer
 
@@ -170,7 +245,7 @@ Ein **Dämonenfürst** tief im Graben, mit dem die Grabensprecher nie verhandelt
 
 ### 4.5 Die Kinder der Langen Nacht
 
-- **Erkennungszeichen:** schwarz bemalte Gesichter mit weißen Sternpunkten, Obsidianklingen, Federn von Nachtvögeln.
+- **Erkennungszeichen:** Obsidianklingen, Federn von Nachtvögeln.
 - **Mitglieder:** Überlebende niedergebrannter Dörfer, entlaufene Opfer aus der Fördergrube, ehemalige Grabensprecher, die ihre Würde verloren haben, ein paar Fanatiker.
 - **Stärke:** klein, aber entschlossen. Jaguarkrieger als Elite, ein paar paktgebundene Dämonen als Verstärkung.
 
@@ -189,7 +264,6 @@ Ein **Dämonenfürst** tief im Graben, mit dem die Grabensprecher nie verhandelt
 - **Hafen und Festung:** Eine Steinfestung auf einer vorgelagerten Insel, Galeonen, Lagerhäuser voller Barren.
 - **Gesellschaft:** Ganz oben die im Mutterland Geborenen, darunter die in der Kolonie geborenen Nachfahren, dann Menschen gemischter Herkunft, ganz unten Einheimische und Versklavte.
 - **Kolonialsystem:** Jedem verdienten Eroberer werden Dörfer „anvertraut“ (historisch: *Encomienda*). Er soll sie angeblich „schützen und bekehren“, in der Praxis müssen sie Tribut zahlen und Arbeitskräfte stellen. Hier: Arbeitskräfte für die Fördergrube.
-- **Atmosphäre:** Glockengeläut, Prozessionen, Soldaten in Brustpanzern, die in der Hitze schwitzen. Prunk in der Mitte, Elend am Rand.
 
 **NPCs:**
 - **Gouverneur Don Aurelio de Valcárcel** *(Platzhalter)* – Vater der Prinzessin. Stolz, hart, kühl kalkulierend, aber die Liebe zu seiner Tochter ist echt. Will die Sache leise lösen, weil niemand vom Pakt erfahren darf und eine Armee zu langsam wäre. *Geheimnis:* Er weiß genau, warum seine Tochter entführt wurde, und verschweigt es der Gruppe.
@@ -292,39 +366,6 @@ Ein **Dämonenfürst** tief im Graben, mit dem die Grabensprecher nie verhandelt
 
 ---
 
-### 5.6 Tenalco (*te-NAL-ko*) – Hauptstadt der Einheimischen *(optional)*
-
-**Historisches Vorbild:** Tenochtitlan, die Hauptstadt der Azteken, eine der größten Städte der Welt um 1500, mit vermutlich um die 200.000 Einwohnern. Die Spanier waren überwältigt, manche fühlten sich an Venedig erinnert oder glaubten zu träumen.
-
-**Aufbau:**
-- **Lage:** Auf Inseln in einem großen Hochlandsee, mit Blick auf den fernen Graben. Drei breite **Dammstraßen** verbinden die Stadt mit dem Ufer. Sie haben Brücken, die man im Kriegsfall entfernen kann.
-- **Chinampas:** Künstliche Gärten im See, aus Schlamm und Schilf aufgeschüttet und mit Weiden befestigt. Hier wachsen Mais, Bohnen, Chili, Blumen, mehrere Ernten im Jahr.
-- **Kanäle:** Die halbe Stadt bewegt sich per Kanu. Viele Straßen sind halb Weg, halb Kanal.
-- **Aquädukt:** Frisches Quellwasser kommt über einen steinernen Kanal vom Festland.
-- **Sauberkeit:** Straßen wurden täglich gefegt, Abfälle entsorgt. Historisch deutlich sauberer als europäische Städte jener Zeit.
-- **Heiliger Bezirk:** Ummauerter Tempelbezirk im Zentrum mit der großen **Doppelpyramide** (zwei Tempel nebeneinander auf einer Plattform), dazu kleinere Tempel, ein Ballspielplatz, Priesterschulen, Schädelgestelle. In deiner Welt: Einer der beiden Tempel ist dem Graben und dem Alten Tribut geweiht.
-- **Der Markt:** Ein riesiger Markt nach dem Vorbild von Tlatelolco, mit zehntausenden Besuchern am Tag. Jede Warenart hat ihre eigene Gasse: Gold, Federn, Jade, Stoffe, Kakao, Sklaven, Kräuter, Keramik. Marktrichter schlichten Streit direkt vor Ort. Bezahlt wird mit Kakaobohnen, Baumwolltüchern und Kupferäxten.
-- **Viertel:** Die Stadt ist in Nachbarschaften gegliedert (*Calpolli*), jede mit eigenem Tempel, eigener Schule und eigenen Kriegern.
-- **Palast:** Ein gewaltiger Palastkomplex mit Gärten, einem Tierpark mit Jaguaren, Schlangen und Raubvögeln und einem Vogelhaus mit Quetzals. Historisch hatte Moctezuma genau so etwas.
-- **Militär:** Elite-Kriegerorden der **Adlerkrieger** und **Jaguarkrieger**, erkennbar an Federkostümen und Tierhelmen.
-- **Fernhändler:** Die *Pochteca* reisen in bewaffneten Karawanen durchs Land und dienen nebenbei als Spione.
-
-**NPCs:**
-- **Huey Tlatoani Tenoch** (*TE-notsch*) – Herrscher, der zwischen Krieg und Verhandlung schwankt. Distanziert sich offiziell von der Sekte. Ob er sie heimlich unterstützt, entscheidest du.
-- **Cihuacoatl Huemac** (*si-wa-KO-atl, WE-mak*) – Zweiter Herrscher, zuständig für Verwaltung und Kult. Kühler Stratege, Kopf der Kriegsfalken. Vielleicht der wahre Unterstützer der Sekte.
-- **Yaretzi** (*ja-RET-si*) – Tochter des Herrschers. Spiegelfigur zur Prinzessin. Wichtig, falls die Gruppe „zurückentführen“ will.
-- **Coaxoch** (*KO-a-schotsch*) – Oberste Grabensprecherin der Hauptstadt. Hält am Alten Tribut fest und verabscheut die Sekte. Mögliche Verbündete.
-- **Ehecatl** (*e-HE-katl*) – Pochteca-Fernhändler mit Kontakten zu beiden Seiten. Informationsquelle und Fluchthelfer.
-- **Xiuh** (*SCHIU*) – Adlerkrieger und Leibwächter von Yaretzi, loyal bis in den Tod.
-- **Miyotl** (*MI-jotl*) – Tlacuilo (Schreiberin), führt die Chroniken. Weiß mehr über die Geschichte des Grabens als irgendwer sonst.
-
-**Einsatzmöglichkeiten:**
-- Die Gruppe will Druck ausüben oder Yaretzi entführen: Infiltration, Intrige, Flucht über Kanäle und Dammstraßen.
-- Diplomatie: Die Gruppe sucht Hilfe gegen die Sekte bei Coaxoch oder Tenoch.
-- Für später: Zentrum einer größeren Kampagne über Krieg, Widerstand und den Graben.
-
----
-
 ## 6. Der Regenwald
 
 ### 6.1 Grundlagen
@@ -399,7 +440,6 @@ Am Boden ist es selbst mittags dämmrig, man sieht oft nur 10–20 Meter weit. W
 
 ### 6.6 Gefahren auf der Reise
 
-- **Orientierung:** Ohne Führer verirrt man sich leicht. Survival-Proben, sonst Zeitverlust (wichtig für den Countdown). Der Graben hilft als Orientierung, aber direkt an der Kante ist es gefährlich.
 - **Hitze und Erschöpfung:** In schwerer Rüstung Konstitutionsrettungswürfe gegen Erschöpfung (DMG-Regeln für extreme Hitze), besonders am Graben.
 - **Krankheiten:** Fieber durch Moskitos oder schlechtes Wasser. Sparsam einsetzen.
 - **Schwieriges Gelände:** Unterholz, Schlamm, Wurzeln. Halbe Bewegungsrate im Kampf.
@@ -413,25 +453,3 @@ Am Boden ist es selbst mittags dämmrig, man sieht oft nur 10–20 Meter weit. W
 - **Riechen:** Feuchte Erde, faulendes Laub, süße Blüten. Am Graben: Schwefel, heißer Stein, verbranntes Copal.
 - **Fühlen:** Schweiß, der nicht trocknet, klebrige Luft, Spinnweben im Gesicht, Schlamm in den Stiefeln. Am Graben: Hitze im Gesicht wie vor einem offenen Ofen.
 - **Sehen:** Grün in hundert Schattierungen, Lichtflecken auf dem Boden, Nebel über dem Fluss am Morgen, leuchtende Pilze nachts. Am Horizont ein rotes Glühen, das nie erlischt.
-
----
-
-## 7. Weitere Inspiration
-
-- **Tomb of Annihilation** (offizielles 5e-Abenteuer): Dschungel-Setting Chult mit Ruinen, Untoten und Dinosauriern. Viele Statblöcke und Dschungelregeln.
-- **Planet Earth (BBC), Folge „Jungles“:** Bilder und Geräusche des Regenwalds.
-- **Popol Vuh** (Maya-Mythologie): die Unterwelt Xibalba, die Heldenzwillinge, das Ballspiel gegen die Herren der Unterwelt. Perfekt als Vorbild für die Dämonen im Graben.
-- **Aztekische Mythologie:** Tzitzimimeh, Neue-Feuer-Zeremonie, Mictlan (die Totenwelt mit neun Ebenen, passend zu den neun Höllen).
-- **Bernal Díaz del Castillo:** Augenzeugenbericht eines Konquistadors über Tenochtitlan. Gut, um zu verstehen, wie die Eroberer die Stadt erlebten.
-- **Bartolomé de las Casas:** Bericht über die Verwüstung der Westindischen Länder. Vorbild für Fray Tomás.
-
----
-
-## 8. Offene Punkte
-
-- [ ] Wer sind die Eroberer genau? (Name, Kultur, Religion, Motive)
-- [ ] Endgültige Namen für Gouverneur, Prinzessin und Kolonialstadt
-- [ ] Wie genau funktioniert der Förderpakt? Was steht im Vertrag?
-- [ ] Unterstützt der Tlatoani oder der Cihuacoatl heimlich die Sekte?
-- [ ] Was passiert, wenn das Ritual gelingt?
-- [ ] Welche Fäden bleiben für die längere Kampagne offen?
